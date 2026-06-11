@@ -1,0 +1,8 @@
+C:\Users\nem.angelj\Documents\ProyectosAprendizaje\ai_back_agent\ai_backend_agent\src\main\java\com\example\demo\AiBackendAgentApplication.java
+C:\Users\nem.angelj\Documents\ProyectosAprendizaje\ai_back_agent\ai_backend_agent\src\main\java\com\example\demo\config\SecurityConfig.java
+C:\Users\nem.angelj\Documents\ProyectosAprendizaje\ai_back_agent\ai_backend_agent\src\main\java\com\example\demo\config\WebSocketConfig.java
+C:\Users\nem.angelj\Documents\ProyectosAprendizaje\ai_back_agent\ai_backend_agent\src\main\java\com\example\demo\nlp\SemanticMatchingService.java
+C:\Users\nem.angelj\Documents\ProyectosAprendizaje\ai_back_agent\ai_backend_agent\src\main\java\com\example\demo\security\JwtHandShakeInterceptor.java
+C:\Users\nem.angelj\Documents\ProyectosAprendizaje\ai_back_agent\ai_backend_agent\src\main\java\com\example\demo\tenant\TenantContextHolder.java
+C:\Users\nem.angelj\Documents\ProyectosAprendizaje\ai_back_agent\ai_backend_agent\src\main\java\com\example\demo\websocket\AgentSocketHandler.java
+C:\Users\nem.angelj\Documents\ProyectosAprendizaje\ai_back_agent\ai_backend_agent\src\main\java\com\example\demo\websocket\WebSocketAuthenticator.java
